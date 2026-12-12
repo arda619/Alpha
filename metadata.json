@@ -1,0 +1,6 @@
+{
+  "name": "Alpha",
+  "description": "Türkçe sesli yapay zeka asistanı; telefon kontrolü, hava durumu, ekran paylaşımı ve çoklu AI API desteği sunar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
